@@ -1,0 +1,1 @@
+{"dependencies":{"vue":"^3.5.22"},"description":"拓元售票準備助手：活動追蹤、開賣倒數、座位優先順序與開賣前檢查清單（手動購票準備工具）","devDependencies":{"@vitejs/plugin-vue":"^6.0.1","vite":"npm:rolldown-vite@7.1.14"},"name":"tixcraft-ticket-helper","overrides":{"vite":"npm:rolldown-vite@7.1.14"},"private":true,"scripts":{"build":"vite build","dev":"vite","preview":"vite preview"},"type":"module","version":"1.0.0"}
