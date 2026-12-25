@@ -1,0 +1,14 @@
+{
+  "name": "拓元售票準備助手",
+  "short_name": "搶票助手",
+  "description": "活動追蹤、開賣倒數、座位優先順序與開賣前檢查清單",
+  "lang": "zh-Hant",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#fdf8f2",
+  "theme_color": "#8a5a33",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
